@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background: #2c3e50;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+nav {
+    display: flex; /* Membuat logo dan menu sejajar ke samping */
+    justify-content: space-between;
+    align-items: center;
+    background: #2c3e50; /* Sesuai warna di kodinganmu */
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo img {
+    height: 50px; /* Atur ukuran logo sesuai kebutuhan */
+    width: auto;  /* Menjaga proporsi gambar */
+    display: block;
+}
+#map {
+  height: 92vh;
+  width: 100%;
+}
+
+.legend {
+    background: white;
+    padding: 15px;
+    line-height: 1.4;
+    color: #333;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    min-width: 150px; /* Agar kotak legenda cukup lebar untuk teks */
+}
+
+.legend span {
+    font-family: 'Arial', sans-serif;
+    font-size: 13px;
+}
+.author-section {
+    padding: 40px 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.author-card {
+    display: inline-flex;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.author-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Membuat foto jadi bulat */
+    object-fit: cover;
+    border: 3px solid #2c3e50;
+    margin-right: 20px;
+}
+
+.author-info {
+    text-align: left;
+}
+
+.author-info h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.author-info p {
+    margin: 5px 0 0;
+    color: #666;
+}
